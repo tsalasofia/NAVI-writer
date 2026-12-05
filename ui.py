@@ -13,13 +13,14 @@ CSS = """
 html,body,[class*="css"],.stApp{font-family:'Inter',sans-serif;}
 .stApp{background:linear-gradient(135deg,#fff4fa 0%,#f7fbff 55%,#ebfaff 100%) fixed;}
 #MainMenu,footer,header[data-testid="stHeader"]{visibility:hidden;height:0;}
+
 /* the built-in Streamlit sidebar is not used: the chat list lives in the page */
 [data-testid="stSidebar"],[data-testid="stSidebarCollapsedControl"],[data-testid="stExpandSidebarButton"],
 [data-testid="collapsedControl"]{display:none!important;}
 [data-testid="stSidebarNav"]{display:none;}
 .block-container{padding:0 2rem 7rem 2rem;max-width:1400px;}
 
-/* ---------- text: always dark, whatever Streamlit theme is active ---------- */
+/* ---------- text: always dark, whatever Streamlit theme is active   ---------- */
 .stApp,.stApp p,.stApp span,.stApp label,.stApp li,.stApp h1,.stApp h2,.stApp h3,.stApp h4,
 .stApp small,.stApp summary,.stApp button,.stApp button *,
 [data-testid="stMarkdownContainer"] *,[data-testid="stCaptionContainer"] *,
