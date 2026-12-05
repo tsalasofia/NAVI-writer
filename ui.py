@@ -1,4 +1,4 @@
-"""Shared look & feel for Navi (light, pastel pink -> blue gradient, high contrast)."""
+
 import streamlit as st
 
 CSS = """
