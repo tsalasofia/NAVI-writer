@@ -1,4 +1,4 @@
-"""Report writer: templates -> section-by-section RAG generation -> .docx"""
+"""templates ->RAG-> .docx"""
 import datetime
 import io
 import json
@@ -25,9 +25,9 @@ NO_MATERIAL_DISTANCE = 0.9     # if even the best chunk is farther than this -> 
 # ======================================================================
 # Templates
 # ======================================================================
-# A template is a JSON file in ./templates describing structure and style.
+# A template is JSON file in ./templates 
 # Section keys:
-#   title, guidance (what to write), target_words,
+#   title, what to write , target_words,
 #   style: "prose" | "bullets" | "mixed",
 #   from_report: true -> written LAST, from the other sections
 #                (executive summary, conclusion, abstract ...)
